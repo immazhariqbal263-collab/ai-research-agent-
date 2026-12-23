@@ -1,0 +1,5 @@
+
+crewai[litellm]>=1.15.0,<2.0.0
+streamlit>=1.50.0,<2.0.0
+ddgs>=9.0.0,<10.0.0
+pydantic>=2.0.0,<3.0.0
